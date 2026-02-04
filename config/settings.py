@@ -25,11 +25,11 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    'news_projeck',   # sizning app
+    'news_projeck',
 ]
 
 
-# MIDDLEWARE
+
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
     'django.contrib.sessions.middleware.SessionMiddleware',
@@ -41,11 +41,11 @@ MIDDLEWARE = [
 ]
 
 
-# URLS
+
 ROOT_URLCONF = 'config.urls'
 
 
-# TEMPLATES
+
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
@@ -94,11 +94,9 @@ USE_I18N = True
 USE_TZ = True
 
 
-# =======================
-# STATIC FILES (MUHIM!)
-# =======================
 
-STATIC_URL = '/static/'
+
+STATIC_URL = 'static/'
 
 STATICFILES_DIRS = [
     BASE_DIR / 'static',
